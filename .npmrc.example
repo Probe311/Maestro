@@ -1,0 +1,6 @@
+@fortawesome:registry=https://npm.fontawesome.com/
+
+# Colle ton token Font Awesome Pro ici (exemple uniquement).
+# Ne commit jamais un vrai token dans Git.
+//npm.fontawesome.com/:_authToken=YOUR_TOKEN_HERE
+

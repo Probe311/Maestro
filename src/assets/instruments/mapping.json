@@ -1,0 +1,224 @@
+{
+  "instruments": {
+    "inst-violon": {
+      "name": "Violon",
+      "icon": "fa-violin",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-violon.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-alto": {
+      "name": "Alto",
+      "icon": "fa-violin",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-alto.svg",
+      "status": "has_fontawesome",
+      "issue": null
+    },
+    "inst-violoncelle": {
+      "name": "Violoncelle",
+      "icon": "fa-cello",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-violoncelle.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-contrebasse": {
+      "name": "Contrebasse",
+      "icon": "fa-bass",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-contrebasse.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-hautbois": {
+      "name": "Hautbois",
+      "icon": "fa-oboe",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-hautbois.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-flute-traversiere": {
+      "name": "Flûte traversière",
+      "icon": "fa-flute",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-flute-traversiere.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-clarinette": {
+      "name": "Clarinette",
+      "icon": "fa-clarinet",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-clarinette.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-saxophone": {
+      "name": "Saxophone",
+      "icon": "fa-saxophone",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-saxophone.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-trompette": {
+      "name": "Trompette",
+      "icon": "fa-trumpet",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-trompette.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-cor": {
+      "name": "Cor",
+      "icon": "fa-french-horn",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-cor.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-trombone": {
+      "name": "Trombone",
+      "icon": "fa-trombone",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-trombone.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-tuba": {
+      "name": "Tuba",
+      "icon": "fa-tuba",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-tuba.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-percussions-orchestre": {
+      "name": "Percussions d'orchestre",
+      "icon": "fa-drum",
+      "hasPreciseIcon": false,
+      "svgFile": "inst-percussions-orchestre.svg",
+      "status": "needs_svg",
+      "issue": "Icône générique (fa-drum)"
+    },
+    "inst-piano": {
+      "name": "Piano",
+      "icon": "fa-piano",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-piano.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-piano-jazz": {
+      "name": "Piano-jazz",
+      "icon": "fa-piano",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-piano-jazz.svg",
+      "status": "has_fontawesome",
+      "issue": null
+    },
+    "inst-harpe": {
+      "name": "Harpe",
+      "icon": "fa-harp",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-harpe.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-grande-harpe": {
+      "name": "Grande harpe",
+      "icon": "svg-harp-grande",
+      "hasPreciseIcon": false,
+      "svgFile": "inst-grande-harpe.svg",
+      "status": "needs_svg",
+      "issue": "Icône custom (harp-grande)"
+    },
+    "inst-guitare-classique": {
+      "name": "Guitare classique",
+      "icon": "fa-guitar",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-guitare-classique.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-orgue": {
+      "name": "Orgue",
+      "icon": "fa-organ",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-orgue.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-clavecin": {
+      "name": "Clavecin",
+      "icon": "fa-piano",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-clavecin.svg",
+      "status": "has_fontawesome",
+      "issue": null
+    },
+    "inst-flute-a-bec": {
+      "name": "Flûte à bec",
+      "icon": "fa-flute",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-flute-a-bec.svg",
+      "status": "has_fontawesome",
+      "issue": null
+    },
+    "inst-cornemuse": {
+      "name": "Cornemuse",
+      "icon": "svg-bagpipe",
+      "hasPreciseIcon": false,
+      "svgFile": "inst-cornemuse.svg",
+      "status": "needs_svg",
+      "issue": "Icône custom (bagpipe)"
+    },
+    "inst-harpe-celtique": {
+      "name": "Harpe celtique",
+      "icon": "svg-celte-harp",
+      "hasPreciseIcon": false,
+      "svgFile": "inst-harpe-celtique.svg",
+      "status": "needs_svg",
+      "issue": "Icône custom (celte-harp)"
+    },
+    "inst-batterie": {
+      "name": "Batterie",
+      "icon": "svg-drum-batterie",
+      "hasPreciseIcon": false,
+      "svgFile": "inst-batterie.svg",
+      "status": "needs_svg",
+      "issue": "Icône custom (drum-batterie)"
+    },
+    "inst-guitare-electrique": {
+      "name": "Guitare électrique",
+      "icon": "fa-guitar-electric",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-guitare-electrique.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-guitare-basse": {
+      "name": "Guitare basse",
+      "icon": "fa-guitar-bass",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-guitare-basse.svg",
+      "status": "has_fontawesome"
+    },
+    "inst-chant-moderne": {
+      "name": "Chant moderne",
+      "icon": "fa-microphone",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-chant-moderne.svg",
+      "status": "has_fontawesome",
+      "issue": null
+    },
+    "inst-chant-lyrique": {
+      "name": "Chant lyrique",
+      "icon": "fa-microphone",
+      "hasPreciseIcon": true,
+      "svgFile": "inst-chant-lyrique.svg",
+      "status": "has_fontawesome",
+      "issue": null
+    }
+  },
+  "summary": {
+    "total": 26,
+    "withPreciseIcon": 22,
+    "needsSvg": 4,
+    "byStatus": {
+      "has_fontawesome": 22,
+      "needs_svg": 4
+    },
+    "byIssue": {
+      "custom_icon": 4
+    }
+  }
+}
+

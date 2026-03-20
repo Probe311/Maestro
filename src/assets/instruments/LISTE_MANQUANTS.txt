@@ -1,0 +1,88 @@
+═══════════════════════════════════════════════════════════════════
+  MAPPING FINAL DES ICÔNES D'INSTRUMENTS
+═══════════════════════════════════════════════════════════════════
+
+Total d'instruments dans le catalogue : 26
+Tous les instruments utilisent maintenant des icônes FontAwesome Pro : 26
+
+═══════════════════════════════════════════════════════════════════
+  INSTRUMENTS AVEC ICÔNES FONTAWESOME PRO CUSTOM (4)
+═══════════════════════════════════════════════════════════════════
+
+1.  CORNEMUSE
+    └─ Icône : fa-bagpipes
+    └─ Composant : <FontAwesomeIcon icon={faBagpipes} />
+    └─ Catégorie : Bois
+
+2.  HARPE CELTIQUE
+    └─ Icône : fa-celte-harp
+    └─ Composant : <FontAwesomeIcon icon={faCelteHarp} />
+    └─ Catégorie : Cordes
+
+3.  GRANDE HARPE
+    └─ Icône : fa-harp
+    └─ Composant : <FontAwesomeIcon icon={faHarp} />
+    └─ Catégorie : Cordes
+
+4.  BATTERIE
+    └─ Icône : fa-drum
+    └─ Composant : <FontAwesomeIcon icon={faDrum} />
+    └─ Catégorie : Percussion
+
+═══════════════════════════════════════════════════════════════════
+  TOUS LES INSTRUMENTS AVEC ICÔNES FONTAWESOME (26)
+═══════════════════════════════════════════════════════════════════
+
+✓ Violon (fa-violin)
+✓ Alto (fa-violin)
+✓ Violoncelle (fa-cello)
+✓ Contrebasse (fa-bass)
+✓ Hautbois (fa-oboe)
+✓ Flûte traversière (fa-flute)
+✓ Flûte à bec (fa-flute)
+✓ Clarinette (fa-clarinet)
+✓ Saxophone (fa-saxophone)
+✓ Trompette (fa-trumpet)
+✓ Cor (fa-french-horn)
+✓ Trombone (fa-trombone)
+✓ Tuba (fa-tuba)
+✓ Percussions d'orchestre (fa-drum)
+✓ Piano (fa-piano)
+✓ Piano-jazz (fa-piano)
+✓ Clavecin (fa-piano)
+✓ Harpe (fa-harp)
+✓ Grande harpe (fa-harp) ⭐
+✓ Harpe celtique (fa-celte-harp) ⭐
+✓ Guitare classique (fa-guitar)
+✓ Orgue (fa-organ)
+✓ Guitare électrique (fa-guitar-electric)
+✓ Guitare basse (fa-guitar-bass)
+✓ Cornemuse (fa-bagpipes) ⭐
+✓ Batterie (fa-drum) ⭐
+✓ Chant lyrique (fa-microphone)
+✓ Chant moderne (fa-microphone)
+
+⭐ = Icône FontAwesome Pro custom
+
+═══════════════════════════════════════════════════════════════════
+  IMPORT DES ICÔNES CUSTOM
+═══════════════════════════════════════════════════════════════════
+
+Pour utiliser les icônes custom dans les composants React :
+
+```typescript
+import { 
+  faBagpipes, 
+  faCelteHarp, 
+  faDrum, 
+  faHarp 
+} from '@fortawesome/pro-solid-svg-icons';
+```
+
+Dans le code HTML/CSS, utiliser :
+  <i className="fas fa-bagpipes"></i>
+  <i className="fas fa-celte-harp"></i>
+  <i className="fas fa-drum"></i>
+  <i className="fas fa-harp"></i>
+
+═══════════════════════════════════════════════════════════════════
